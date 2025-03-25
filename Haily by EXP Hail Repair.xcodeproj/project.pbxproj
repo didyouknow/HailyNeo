@@ -1,0 +1,623 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		36296EDF2D92000700F08600 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 36296EDE2D92000700F08600 /* FirebaseCore */; };
+		36296EE12D92000700F08600 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 36296EE02D92000700F08600 /* FirebaseFirestore */; };
+		36296EE62D9217D800F08600 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 36296EE52D9217D800F08600 /* FirebaseAuth */; };
+		36296EEB2D9218EB00F08600 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 36296EEA2D9218EB00F08600 /* FirebaseAnalytics */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		36296EAF2D91FE8700F08600 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 36296E942D91FE8600F08600 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 36296E9B2D91FE8600F08600;
+			remoteInfo = "Haily by EXP Hail Repair";
+		};
+		36296EB92D91FE8700F08600 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 36296E942D91FE8600F08600 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 36296E9B2D91FE8600F08600;
+			remoteInfo = "Haily by EXP Hail Repair";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		36296E9C2D91FE8600F08600 /* Haily by EXP Hail Repair.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Haily by EXP Hail Repair.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		36296EAE2D91FE8700F08600 /* Haily by EXP Hail RepairTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Haily by EXP Hail RepairTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		36296EB82D91FE8700F08600 /* Haily by EXP Hail RepairUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Haily by EXP Hail RepairUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		36296E9E2D91FE8600F08600 /* Haily by EXP Hail Repair */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Haily by EXP Hail Repair";
+			sourceTree = "<group>";
+		};
+		36296EB12D91FE8700F08600 /* Haily by EXP Hail RepairTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Haily by EXP Hail RepairTests";
+			sourceTree = "<group>";
+		};
+		36296EBB2D91FE8700F08600 /* Haily by EXP Hail RepairUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Haily by EXP Hail RepairUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		36296E992D91FE8600F08600 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				36296EDF2D92000700F08600 /* FirebaseCore in Frameworks */,
+				36296EE62D9217D800F08600 /* FirebaseAuth in Frameworks */,
+				36296EEB2D9218EB00F08600 /* FirebaseAnalytics in Frameworks */,
+				36296EE12D92000700F08600 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36296EAB2D91FE8700F08600 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36296EB52D91FE8700F08600 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		36296E932D91FE8600F08600 = {
+			isa = PBXGroup;
+			children = (
+				36296E9E2D91FE8600F08600 /* Haily by EXP Hail Repair */,
+				36296EB12D91FE8700F08600 /* Haily by EXP Hail RepairTests */,
+				36296EBB2D91FE8700F08600 /* Haily by EXP Hail RepairUITests */,
+				36296EE72D92186400F08600 /* Frameworks */,
+				36296E9D2D91FE8600F08600 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		36296E9D2D91FE8600F08600 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				36296E9C2D91FE8600F08600 /* Haily by EXP Hail Repair.app */,
+				36296EAE2D91FE8700F08600 /* Haily by EXP Hail RepairTests.xctest */,
+				36296EB82D91FE8700F08600 /* Haily by EXP Hail RepairUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		36296EE72D92186400F08600 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		36296E9B2D91FE8600F08600 /* Haily by EXP Hail Repair */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 36296EC22D91FE8700F08600 /* Build configuration list for PBXNativeTarget "Haily by EXP Hail Repair" */;
+			buildPhases = (
+				36296E982D91FE8600F08600 /* Sources */,
+				36296E992D91FE8600F08600 /* Frameworks */,
+				36296E9A2D91FE8600F08600 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				36296E9E2D91FE8600F08600 /* Haily by EXP Hail Repair */,
+			);
+			name = "Haily by EXP Hail Repair";
+			packageProductDependencies = (
+				36296EDE2D92000700F08600 /* FirebaseCore */,
+				36296EE02D92000700F08600 /* FirebaseFirestore */,
+				36296EE52D9217D800F08600 /* FirebaseAuth */,
+				36296EEA2D9218EB00F08600 /* FirebaseAnalytics */,
+			);
+			productName = "Haily by EXP Hail Repair";
+			productReference = 36296E9C2D91FE8600F08600 /* Haily by EXP Hail Repair.app */;
+			productType = "com.apple.product-type.application";
+		};
+		36296EAD2D91FE8700F08600 /* Haily by EXP Hail RepairTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 36296EC52D91FE8700F08600 /* Build configuration list for PBXNativeTarget "Haily by EXP Hail RepairTests" */;
+			buildPhases = (
+				36296EAA2D91FE8700F08600 /* Sources */,
+				36296EAB2D91FE8700F08600 /* Frameworks */,
+				36296EAC2D91FE8700F08600 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				36296EB02D91FE8700F08600 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				36296EB12D91FE8700F08600 /* Haily by EXP Hail RepairTests */,
+			);
+			name = "Haily by EXP Hail RepairTests";
+			packageProductDependencies = (
+			);
+			productName = "Haily by EXP Hail RepairTests";
+			productReference = 36296EAE2D91FE8700F08600 /* Haily by EXP Hail RepairTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		36296EB72D91FE8700F08600 /* Haily by EXP Hail RepairUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 36296EC82D91FE8700F08600 /* Build configuration list for PBXNativeTarget "Haily by EXP Hail RepairUITests" */;
+			buildPhases = (
+				36296EB42D91FE8700F08600 /* Sources */,
+				36296EB52D91FE8700F08600 /* Frameworks */,
+				36296EB62D91FE8700F08600 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				36296EBA2D91FE8700F08600 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				36296EBB2D91FE8700F08600 /* Haily by EXP Hail RepairUITests */,
+			);
+			name = "Haily by EXP Hail RepairUITests";
+			packageProductDependencies = (
+			);
+			productName = "Haily by EXP Hail RepairUITests";
+			productReference = 36296EB82D91FE8700F08600 /* Haily by EXP Hail RepairUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		36296E942D91FE8600F08600 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					36296E9B2D91FE8600F08600 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					36296EAD2D91FE8700F08600 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 36296E9B2D91FE8600F08600;
+					};
+					36296EB72D91FE8700F08600 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 36296E9B2D91FE8600F08600;
+					};
+				};
+			};
+			buildConfigurationList = 36296E972D91FE8600F08600 /* Build configuration list for PBXProject "Haily by EXP Hail Repair" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 36296E932D91FE8600F08600;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				36296EDD2D92000700F08600 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 36296E9D2D91FE8600F08600 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				36296E9B2D91FE8600F08600 /* Haily by EXP Hail Repair */,
+				36296EAD2D91FE8700F08600 /* Haily by EXP Hail RepairTests */,
+				36296EB72D91FE8700F08600 /* Haily by EXP Hail RepairUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		36296E9A2D91FE8600F08600 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36296EAC2D91FE8700F08600 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36296EB62D91FE8700F08600 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		36296E982D91FE8600F08600 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36296EAA2D91FE8700F08600 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		36296EB42D91FE8700F08600 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		36296EB02D91FE8700F08600 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 36296E9B2D91FE8600F08600 /* Haily by EXP Hail Repair */;
+			targetProxy = 36296EAF2D91FE8700F08600 /* PBXContainerItemProxy */;
+		};
+		36296EBA2D91FE8700F08600 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 36296E9B2D91FE8600F08600 /* Haily by EXP Hail Repair */;
+			targetProxy = 36296EB92D91FE8700F08600 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		36296EC02D91FE8700F08600 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		36296EC12D91FE8700F08600 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		36296EC32D91FE8700F08600 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Haily by EXP Hail Repair/Preview Content\"";
+				DEVELOPMENT_TEAM = R8AF2WTLUC;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = forwardpine.expHailRepair;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		36296EC42D91FE8700F08600 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Haily by EXP Hail Repair/Preview Content\"";
+				DEVELOPMENT_TEAM = R8AF2WTLUC;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = forwardpine.expHailRepair;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		36296EC62D91FE8700F08600 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3XQ2692RT9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "forwardpine.Haily-by-EXP-Hail-RepairTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Haily by EXP Hail Repair.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Haily by EXP Hail Repair";
+			};
+			name = Debug;
+		};
+		36296EC72D91FE8700F08600 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3XQ2692RT9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "forwardpine.Haily-by-EXP-Hail-RepairTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Haily by EXP Hail Repair.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Haily by EXP Hail Repair";
+			};
+			name = Release;
+		};
+		36296EC92D91FE8700F08600 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3XQ2692RT9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "forwardpine.Haily-by-EXP-Hail-RepairUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Haily by EXP Hail Repair";
+			};
+			name = Debug;
+		};
+		36296ECA2D91FE8700F08600 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3XQ2692RT9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "forwardpine.Haily-by-EXP-Hail-RepairUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Haily by EXP Hail Repair";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		36296E972D91FE8600F08600 /* Build configuration list for PBXProject "Haily by EXP Hail Repair" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				36296EC02D91FE8700F08600 /* Debug */,
+				36296EC12D91FE8700F08600 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		36296EC22D91FE8700F08600 /* Build configuration list for PBXNativeTarget "Haily by EXP Hail Repair" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				36296EC32D91FE8700F08600 /* Debug */,
+				36296EC42D91FE8700F08600 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		36296EC52D91FE8700F08600 /* Build configuration list for PBXNativeTarget "Haily by EXP Hail RepairTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				36296EC62D91FE8700F08600 /* Debug */,
+				36296EC72D91FE8700F08600 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		36296EC82D91FE8700F08600 /* Build configuration list for PBXNativeTarget "Haily by EXP Hail RepairUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				36296EC92D91FE8700F08600 /* Debug */,
+				36296ECA2D91FE8700F08600 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		36296EDD2D92000700F08600 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		36296EDE2D92000700F08600 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 36296EDD2D92000700F08600 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		36296EE02D92000700F08600 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 36296EDD2D92000700F08600 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		36296EE52D9217D800F08600 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 36296EDD2D92000700F08600 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		36296EEA2D9218EB00F08600 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 36296EDD2D92000700F08600 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 36296E942D91FE8600F08600 /* Project object */;
+}
